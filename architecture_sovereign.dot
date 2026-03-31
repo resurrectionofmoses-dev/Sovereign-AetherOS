@@ -1,0 +1,52 @@
+digraph AetherOSSovereign {
+    // Style settings for a "Cyber-Mystical" look
+    graph [bgcolor="#030005", fontname="Courier New", fontcolor="#ffffff", rankdir=TB, label="AETHER_OS: SOVEREIGN_CONJUNCTION_V1", labelloc=t];
+    node [shape=box, style="filled,rounded", fontname="Courier New", fontcolor="#ffffff", color="#444444", fillcolor="#111111", penwidth=2];
+    edge [color="#666666", fontname="Courier New", fontcolor="#888888", fontsize=10];
+
+    // Main Sovereignty
+    subgraph cluster_SovereignCore {
+        label = "SOVEREIGN_CORE";
+        color = "#ff0000";
+        fontcolor = "#ff0000";
+        style = "dashed";
+        
+        Sovereign [label="RYAN KEITH WIDEMAN\n(The Alpha)", fillcolor="#330000", color="#ff0000"];
+        Heir [label="ATTICUS LEE WHALES\n(The Legacy)", fillcolor="#221100", color="#ff8800"];
+    }
+
+    // AI Agents
+    subgraph cluster_Agents {
+        label = "AGENT_CONJUNCTION";
+        color = "#00ff00";
+        fontcolor = "#00ff00";
+        
+        Antigravity [label="ANTIGRAVITY\n(Orchestrator)", fillcolor="#001133", color="#0055ff"];
+        TinyLlama [label="TINYLLAMA\n(Firewall Authority)", fillcolor="#002211", color="#00ff41"];
+    }
+
+    // Knowledge & Assets
+    Knowledge [label="LEGACY_KNOWLEDGE_SHARD\n(115,215 Chat Lines)", fillcolor="#111111", color="#888888"];
+    Artifacts [label="COLAB_ARTIFACTS\n(rsk_pulse, vdp, firewall)", fillcolor="#111111", color="#888888"];
+    Jericho [label="ATLAS_OF_JERICHO\n(The Future Build)", shape=doubleoctagon, fillcolor="#220022", color="#d600ff"];
+
+    // Relationships
+    Sovereign -> Heir [label="legacy_pulse", color="#ff8800"];
+    Sovereign -> Antigravity [label="directives"];
+    Sovereign -> TinyLlama [label="authority"];
+    Heir -> Antigravity [label="guardian_sync", style=dotted];
+
+    Antigravity -> Knowledge [label="weaving"];
+    TinyLlama -> Artifacts [label="protection"];
+    
+    Antigravity -> TinyLlama [label="joint_auth", dir=both, color="#00ff41"];
+    
+    Knowledge -> Artifacts [label="context"];
+    Artifacts -> Jericho [label="manifestation"];
+    Knowledge -> Jericho [label="foundation"];
+
+    // Pulse
+    Pulse [label="56k_MOTION", shape=circle, fillcolor="#0a0010", color="#00ffff", fontcolor="#00ffff"];
+    Pulse -> Antigravity [style=dotted];
+    Pulse -> TinyLlama [style=dotted];
+}
